@@ -30,3 +30,8 @@ env/
 
 # .vscode
 .vscode/
+.venv-docker/
+
+# Large profile/trace files
+gsm8k_profile/
+*.trace.json

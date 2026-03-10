@@ -136,3 +136,13 @@ module = [
     "datasets.*",
 ]
 ignore_missing_imports = true
+
+[[tool.uv.index]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
+
+[tool.uv]
+# 强制 uv 使用此目录，如果不存在，uv 运行命令时会报错
+managed = true
+project-environment = ".venv-docker"
